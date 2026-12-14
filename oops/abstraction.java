@@ -62,25 +62,66 @@
 // 5. A class can implement multiple interfaces.
 // 6. Interfaces can also contain default and static methods
 
-interface Animal {
+// interface Animal {
 
-    void sound();
+//     void sound();
 
+// }
+
+// class Dog implements Animal {
+
+//     public void sound() {
+//         System.out.println("Dog barks");
+//     }
+// }
+
+// public class abstraction{
+
+//     public static void main(String[] args) {
+
+//         Dog d = new Dog();
+
+//         d.sound();
+//     }
+// }
+
+
+
+interface Bank {
+
+    void deposit();
+
+    void withdraw();
+
+    void checkBalance();
 }
 
-class Dog implements Animal {
+class SBI implements Bank {
 
-    public void sound() {
-        System.out.println("Dog barks");
+    public void deposit() {
+        System.out.println("SBI: Amount deposited successfully");
+    }
+
+    public void withdraw() {
+        System.out.println("SBI: Amount withdrawn successfully");
+    }
+
+    public void checkBalance() {
+        System.out.println("SBI: Your balance is 50000");
     }
 }
 
-public class abstraction{
+
+public class abstraction {
 
     public static void main(String[] args) {
 
-        Dog d = new Dog();
+        Bank b = new SBI();
 
-        d.sound();
+        b.deposit();
+        b.withdraw();
+        b.checkBalance();
+
     }
 }
+

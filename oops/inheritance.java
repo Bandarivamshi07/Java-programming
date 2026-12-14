@@ -6,7 +6,6 @@
 // - Child class = Subclass / Derived class.
 // - extends = Keyword used to inherit a class.
 
-
 // class Animal {
 
 //     void eat() {
@@ -40,9 +39,6 @@
 //     }
 // }
 
-
-
-
 class Student {
 
     void writing() {
@@ -71,12 +67,9 @@ public class inheritance {
 
         CollegeStudent s = new CollegeStudent();
 
-        // Parent class methods
         s.writing();
         s.eating();
         s.exam();
-
-        // Child class method
         s.playing();
     }
 }

@@ -35,7 +35,6 @@ class Bank{
     private String name;
     private int balance;
 
-    //set method
     public  void setName(String name){
         this.name = name;
     }
@@ -44,7 +43,7 @@ class Bank{
         this.balance =balance;
     }
 
-    //get method
+  
     public  String getName(){
         return name;
     }
@@ -57,10 +56,10 @@ class Bank{
     public class encapsulation {
     public static void main(String[] args) {
          Bank n1 = new Bank();
-        // Set values
+       
         n1.setName("Vamshi");
         n1.setBalance(25);
-        // Gett values
+ 
         System.out.println("Name: " + n1.getName());
         System.out.println("Balance: " + n1.getBalance());
     }
